@@ -1,0 +1,57 @@
+{
+    "name": "@doccler/mcp-server",
+    "version": "1.0.5",
+    "description": "Doccler MCP Server - Connect your IDE to your documentation platform",
+    "type": "module",
+    "main": "dist/index.js",
+    "bin": {
+        "doccler-mcp": "./dist/index.js"
+    },
+    "files": [
+        "dist",
+        "README.md"
+    ],
+    "scripts": {
+        "build": "tsc",
+        "dev": "tsx src/index.ts",
+        "start": "node dist/index.js",
+        "inspect": "npx @modelcontextprotocol/inspector node dist/index.js",
+        "prepublishOnly": "npm run build"
+    },
+    "keywords": [
+        "mcp",
+        "model-context-protocol",
+        "doccler",
+        "documentation",
+        "ai",
+        "ide",
+        "cursor",
+        "vscode",
+        "claude"
+    ],
+    "author": "Doccler <help@doccler.app>",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/doccler/mcp-server"
+    },
+    "homepage": "https://doccler.app",
+    "bugs": {
+        "url": "https://github.com/doccler/mcp-server/issues"
+    },
+    "dependencies": {
+        "@modelcontextprotocol/sdk": "^1.0.0",
+        "zod": "^3.25.0"
+    },
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "tsx": "^4.19.0",
+        "typescript": "^5.0.0"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "publishConfig": {
+        "access": "public"
+    }
+}

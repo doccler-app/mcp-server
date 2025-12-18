@@ -1,0 +1,14 @@
+{
+    "mcpServers": {
+        "doccler": {
+            "command": "node",
+            "args": [
+                "REPLACE_WITH_ABSOLUTE_PATH/mcp-server/dist/index.js"
+            ],
+            "env": {
+                "DOCCLER_API_KEY": "your-api-key-here",
+                "DOCCLER_API_URL": "https://doccler.com/api"
+            }
+        }
+    }
+}
